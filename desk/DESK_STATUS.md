@@ -1,9 +1,9 @@
 # DESK STATUS — v6 Actions, code-rendered, no model
 
-- v6 Actions 2026-12-04T15:47:58Z — status: OK
-- Price file age: 19.5 hours (generated 2026-12-03T20:19:33Z, read from raw-url) — not stale.
+- v6 Actions 2026-12-04T20:47:04Z — status: OK
+- Price file age: 0.9 hours (generated 2026-12-04T19:55:36Z, read from raw-url) — not stale.
 - API spend this month so far: $0.00 (hard limit $92, today $0.00).
-- Source health: 184 ok / 42 missing / 38 swapped; 1 skipped (key not set).
+- Source health: 187 ok / 39 missing / 38 swapped; 1 skipped (key not set).
 - Book 1: n=0 open=0 · mean R n/a · mean twin_R n/a · diff n/a · bootstrap 90% lower bound of diff n/a (10,000 resamples, seed 7) · max drawdown 0.00R · logged-before-fill 0/0 · open marks Σ +0.00R  //  Book 2: n=7 open=0 · mean R +0.33 · mean twin_R -0.01 · diff +0.34 · bootstrap 90% lower bound of diff -0.37 (10,000 resamples, seed 7) · max drawdown 2.04R · logged-before-fill 3/7 · open marks Σ +0.00R
 
 ## Gate verdict by market
@@ -23,25 +23,25 @@ Legs (a) verified driver, (b) trigger, (f) desk-written opposing case are suppli
 ## Gate evidence
 
 - oil long: (a) none in window
-  - (f) gate_inputs.json written 736 h ago (> 24 h)
+  - (f) gate_inputs.json written 741 h ago (> 24 h)
   - (b) Hormuz war A: na
 - oil short: (a) none in window
-  - (f) gate_inputs.json written 736 h ago (> 24 h)
+  - (f) gate_inputs.json written 741 h ago (> 24 h)
   - (b) Hormuz war B: na
 - tankers long: (a) none in window
-  - (f) gate_inputs.json written 736 h ago (> 24 h)
+  - (f) gate_inputs.json written 741 h ago (> 24 h)
   - (b) Shadow-fleet sanctions B: na
 - copper long: (a) none in window
-  - (f) gate_inputs.json written 736 h ago (> 24 h)
+  - (f) gate_inputs.json written 741 h ago (> 24 h)
   - (b) Chile copper labour B: na
 - corn long: (a) none in window
-  - (f) gate_inputs.json written 736 h ago (> 24 h)
+  - (f) gate_inputs.json written 741 h ago (> 24 h)
   - (b) US harvest / grains B: fail
 - wheat long: (a) none in window
-  - (f) gate_inputs.json written 736 h ago (> 24 h)
+  - (f) gate_inputs.json written 741 h ago (> 24 h)
   - (b) Black Sea / Ukraine B: fail
 - gold long: (a) none in window
-  - (f) gate_inputs.json written 736 h ago (> 24 h)
+  - (f) gate_inputs.json written 741 h ago (> 24 h)
   - (b) Fed / real yields A: na
 
 ## Gate (b) clauses
@@ -55,41 +55,41 @@ Clauses extracted from the claude/THREADS.md trigger of the ticket for each mark
 | oil long | Hormuz war A | bridge BZ=F DIP_ZONE with trend UP | - | - | not evaluable | needs documents / counts / polls / other data the job cannot read |
 | oil short | Hormuz war B | PortWatch Hormuz 7d mean of n_total ≥ /day | - | - | not evaluable | needs documents / counts / polls / other data the job cannot read |
 | oil short | Hormuz war B | no new UKMTO warning number for 7 days | - | - | not evaluable | needs documents / counts / polls / other data the job cannot read |
-| oil short | Hormuz war B | BZ=F close <100 | BZ=F < 100 | 90.16 | true | BZ=F.last 90.16 bar 2026-12-03 |
+| oil short | Hormuz war B | BZ=F close <100 | BZ=F < 100 | 91.69 | true | BZ=F.last 91.69 bar 2026-12-04 |
 | tankers long | Shadow-fleet sanctions B | = bridge FRO trend UP + DIP_ZONE | - | - | not evaluable | needs documents / counts / polls / other data the job cannot read |
 | tankers long | Shadow-fleet sanctions B | a UKMTO warning number quoted by two outlets ≤72h — E7 ; today trend FLAT = not met | - | - | not evaluable | needs documents / counts / polls / other data the job cannot read |
 | copper long | Chile copper labour B | = a company IR page or Sernageomin notice, dated after 16 Oct and ≤72h old, containing one mine name | - | - | not evaluable | needs documents / counts / polls / other data the job cannot read |
 | copper long | Chile copper labour B | the word strike, huelga or paralización | - | - | not evaluable | needs documents / counts / polls / other data the job cannot read |
 | copper long | Chile copper labour B | bridge HG=F DIP_ZONE with trend UP | - | - | not evaluable | needs documents / counts / polls / other data the job cannot read |
 | corn long | US harvest / grains B | NASS Crop Progress corn harvested ≥5 pts behind the 5-yr average | - | - | not evaluable | needs documents / counts / polls / other data the job cannot read |
-| corn long | US harvest / grains B | ZC=F close >500 | ZC=F > 500 | 464.75 | false | ZC=F.last 464.75 bar 2026-12-03 |
+| corn long | US harvest / grains B | ZC=F close >500 | ZC=F > 500 | 460.0 | false | ZC=F.last 460.0 bar 2026-12-04 |
 | wheat long | Black Sea / Ukraine B | port outage or Azov closure confirmed Tier 1 | - | - | not evaluable | needs documents / counts / polls / other data the job cannot read |
-| wheat long | Black Sea / Ukraine B | ZW=F close >690 | ZW=F > 690 | 589.5 | false | ZW=F.last 589.5 bar 2026-12-03 |
+| wheat long | Black Sea / Ukraine B | ZW=F close >690 | ZW=F > 690 | 583.0 | false | ZW=F.last 583.0 bar 2026-12-04 |
 | gold long | Fed / real yields A | = a treasury.gov/FRED DFII10 print ≤2.70 dated on or before 4 Nov | DFII10 ≤ 2.70 | 2.64 | not evaluable | DFII10 dated 2026-10-27: older than 7 days or missing |
 
 ## Bridge prices (asof = the bar date of the last price)
 
 | symbol | last | 1d % | trend | dip_zone | asof |
 |---|---|---|---|---|---|
-| BZ=F | 90.16 | -5.42 | DOWN | True | 2026-12-03 |
-| FRO | 46.83 | -4.12 | DOWN | True | 2026-12-03 |
-| HG=F | 5.694 | 1.88 | DOWN | True | 2026-12-03 |
-| ZC=F | 464.75 | 3.51 | FLAT | False | 2026-12-03 |
-| ZW=F | 589.5 | 4.43 | FLAT | False | 2026-12-03 |
-| GC=F | 3782.3 | 2.79 | FLAT | False | 2026-12-03 |
-| SI=F | 46.44 | 4.98 | FLAT | False | 2026-12-03 |
-| NG=F | 3.683 | 3.69 | UP | False | 2026-12-03 |
-| EWZ | 31.34 | -2.7 | DOWN | True | 2026-12-03 |
-| SPY | 738.62 | -0.03 | FLAT | False | 2026-12-03 |
-| BNO | 60.77 | -2.99 | FLAT | False | 2026-12-03 |
-| SCO | 20.05 | 5.3 | FLAT | False | 2026-12-03 |
-| GLD | 343.85 | 2.51 | DOWN | False | 2026-12-03 |
-| CPER | 33.82 | 0.51 | DOWN | True | 2026-12-03 |
-| COPX | 64.44 | 1.16 | DOWN | False | 2026-12-03 |
-| CORN | 17.54 | -0.34 | FLAT | False | 2026-12-03 |
-| WEAT | 21.43 | -1.02 | DOWN | True | 2026-12-03 |
-| UNG | 10.32 | 4.56 | FLAT | False | 2026-12-03 |
-| SLV | 41.71 | 3.63 | DOWN | False | 2026-12-03 |
+| BZ=F | 91.69 | -1.34 | DOWN | True | 2026-12-04 |
+| FRO | 47.96 | 2.25 | FLAT | False | 2026-12-04 |
+| HG=F | 5.666 | 0.85 | DOWN | True | 2026-12-04 |
+| ZC=F | 460.0 | 2.22 | FLAT | False | 2026-12-04 |
+| ZW=F | 583.0 | 3.83 | FLAT | False | 2026-12-04 |
+| GC=F | 3809.1 | 1.01 | FLAT | False | 2026-12-04 |
+| SI=F | 46.52 | 1.29 | FLAT | False | 2026-12-04 |
+| NG=F | 3.573 | -2.35 | UP | True | 2026-12-04 |
+| EWZ | 31.17 | -0.59 | DOWN | True | 2026-12-04 |
+| SPY | 729.33 | -1.33 | DOWN | True | 2026-12-04 |
+| BNO | 59.97 | -1.23 | DOWN | True | 2026-12-04 |
+| SCO | 20.6 | 2.46 | FLAT | False | 2026-12-04 |
+| GLD | 346.7 | 1.13 | FLAT | False | 2026-12-04 |
+| CPER | 33.64 | -0.36 | DOWN | True | 2026-12-04 |
+| COPX | 63.67 | -1.12 | DOWN | True | 2026-12-04 |
+| CORN | 17.39 | -0.91 | FLAT | False | 2026-12-04 |
+| WEAT | 21.21 | -1.12 | DOWN | False | 2026-12-04 |
+| UNG | 9.9999 | -3.01 | DOWN | True | 2026-12-04 |
+| SLV | 41.84 | 0.74 | FLAT | False | 2026-12-04 |
 
 Real-yield data (FRED) newest date: 2026-10-27; stale: True.
 Gate legs not evaluable: fed real-yield leg.
